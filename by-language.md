@@ -1744,7 +1744,7 @@
 - [mtdvio/every-programmer-should-know](https://github.com/mtdvio/every-programmer-should-know) - A collection of (mostly) technical things every software developer should know about
 - [Qwant/qwantmaps](https://github.com/Qwant/qwantmaps) - Central repository for Qwant Maps resources
 - [ft-interactive/story-playbook](https://github.com/ft-interactive/story-playbook) - Guides to a set of news story layout templates, collectively called the Story Playbook
-- [jorgebucaran/awsm.fish](https://github.com/jorgebucaran/awsm.fish) - A curation of prompts, plugins & other Fish treasures 🐚💎
+- [jorgebucaran/awsm.fish](https://github.com/jorgebucaran/awsm.fish) - A curation of prompts, plugins & other Fish treasures 🐚
 - [NicoleEichenberger/WatermarkOntology](https://github.com/NicoleEichenberger/WatermarkOntology) - A historical watermark ontology based on the WZIS classification schema
 - [horazont/muchopper](https://github.com/horazont/muchopper) - 
 - [WebThingsIO/docs](https://github.com/WebThingsIO/docs) - WebThings Documentation
@@ -1980,7 +1980,7 @@
 - [mpphp/mpphp](https://github.com/mpphp/mpphp) - Micro Procedural PHP Framework
 - [tobyzerner/json-api-php](https://github.com/tobyzerner/json-api-php) - JSON-API (http://jsonapi.org) responses in PHP.
 - [syseleven/shared-secrets](https://github.com/syseleven/shared-secrets) - Shared-Secrets is an application that helps you to simply share one-time secrets over the web.
-- [openfoodfacts/openfoodfacts-php](https://github.com/openfoodfacts/openfoodfacts-php) - PHP wrapper for Open Food Facts
+- [openfoodfacts/openfoodfacts-php](https://github.com/openfoodfacts/openfoodfacts-php) - PHP wrapper for Open Food Facts - doc: https://openfoodfacts.github.io/openfoodfacts-php
 - [norkunas/youtube-dl-php](https://github.com/norkunas/youtube-dl-php) - A PHP wrapper for youtube-dl or yt-dlp.
 - [agorakit/agorakit](https://github.com/agorakit/agorakit) - Groupware for citizens to organize on the Web
 - [kktsvetkov/krumo](https://github.com/kktsvetkov/krumo) - Krumo: Structured information display solution for PHP
