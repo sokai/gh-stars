@@ -44,6 +44,7 @@
 - [Markdown](#markdown)
 - [Mermaid](#mermaid)
 - [NCL](#ncl)
+- [Nickel](#nickel)
 - [Nix](#nix)
 - [Nunjucks](#nunjucks)
 - [Objective-C](#objective-c)
@@ -1383,6 +1384,10 @@
 ## NCL 
 
 - [nickel-lang/organist](https://github.com/nickel-lang/organist) - Control all your tooling from a single console
+
+## Nickel 
+
+- [onixcomputer/onix-core](https://github.com/onixcomputer/onix-core) - OnixComputer infrastructure core repository
 
 ## Nix 
 
@@ -2753,7 +2758,6 @@
 - [nix-community/colmena](https://github.com/nix-community/colmena) - A simple, stateless NixOS deployment tool [maintainer=@stepbrobd, @NickCao, @zhaofengli]
 - [zensical/zensical](https://github.com/zensical/zensical) - A modern static site generator by the Material for MkDocs team
 - [anomalyco/opencode](https://github.com/anomalyco/opencode) - The open source coding agent.
-- [onixcomputer/onix-core](https://github.com/onixcomputer/onix-core) - OnixComputer infrastructure core repository
 - [yaxitech/ragenix](https://github.com/yaxitech/ragenix) - age-encrypted secrets for NixOS; drop-in replacement for agenix
 - [deltarocks/fleet](https://github.com/deltarocks/fleet) - NixOS cluster configuration tool
 - [sozu-proxy/sozu](https://github.com/sozu-proxy/sozu) - Sōzu HTTP reverse proxy, configurable at runtime, fast and safe, built in Rust. It is awesome!
