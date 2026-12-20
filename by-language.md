@@ -770,6 +770,7 @@
 - [deltachat/deltachat-android](https://github.com/deltachat/deltachat-android) - Decentralized private messenger with chat-shared tools and games for Android
 - [klinker24/talon-for-twitter-android](https://github.com/klinker24/talon-for-twitter-android) - The most powerful and beautiful Twitter client available.
 - [MKergall/osmbonuspack](https://github.com/MKergall/osmbonuspack) - A third-party library of (very) useful additional objects for osmdroid
+- [osmandapp/OsmAnd](https://github.com/osmandapp/OsmAnd) - OsmAnd
 - [ukanth/afwall](https://github.com/ukanth/afwall) - AFWall+ (Android Firewall +) - iptables based firewall for Android
 - [Freeyourgadget/Gadgetbridge](https://github.com/Freeyourgadget/Gadgetbridge) - We are on codeberg.org now! https://codeberg.org/Freeyourgadget/Gadgetbridge -  Gadgetbridge - A free and cloudless replacement for your gadget vendors' closed source Android applications. Supports Pe
 - [OpenRefine/OpenRefine](https://github.com/OpenRefine/OpenRefine) - OpenRefine is a free, open source power tool for working with messy data and improving it
@@ -1755,7 +1756,6 @@
 - [jsxc/jsxc-plugin-omemo](https://github.com/jsxc/jsxc-plugin-omemo) - OMEMO plugin for JSXC version 4 or above.
 - [mbeaudru/modern-js-cheatsheet](https://github.com/mbeaudru/modern-js-cheatsheet) - Cheatsheet for the JavaScript knowledge you will frequently encounter in modern projects.
 - [texti/texti.github.io](https://github.com/texti/texti.github.io) - Website and Spec(ification) - Text with Instructions (.texti) - Structured Documents in Text with Formatting Conventions - The Best of Markdown, Wikipedia Markup, LaTeX & Friends - All Together Now
-- [osmandapp/OsmAnd](https://github.com/osmandapp/OsmAnd) - OsmAnd
 - [csvconf/data-tables.csv](https://github.com/csvconf/data-tables.csv) - “Open terminals”, “load CSVs”, “start hacking”
 - [jlukic/Git-Aliases](https://github.com/jlukic/Git-Aliases) - Git config boilerplate with useful aliases and colored output
 - [lunarthegrey/letsencrypt-to-prosody](https://github.com/lunarthegrey/letsencrypt-to-prosody) - Project moved to https://github.com/crypto-world/letsencrypt-to-prosody
