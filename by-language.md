@@ -3010,7 +3010,6 @@
 - [testssl/testssl.sh](https://github.com/testssl/testssl.sh) - Testing TLS/SSL encryption anywhere on any port
 - [mackal/ripeps](https://github.com/mackal/ripeps) - Little script to rip episodes from a DVD via HandBrakeCLI
 - [mosladil/handbrakecli](https://github.com/mosladil/handbrakecli) - Script for automatic conversion
-- [ydns/bash-updater](https://github.com/ydns/bash-updater) - YDNS Bash Updater Script
 - [freifunk-berlin/firmware](https://github.com/freifunk-berlin/firmware) - DEPRECATED: Build system for Berlin firmware. Please user the pinned falter-repos instead
 - [megastep/makeself](https://github.com/megastep/makeself) - A self-extracting archiving tool for Unix systems, in 100% shell script.
 - [cr/mkPirateBox](https://github.com/cr/mkPirateBox) - .ipk package that turns your mint OpenWRT into a PirateBox
