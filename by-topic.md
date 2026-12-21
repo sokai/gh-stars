@@ -4647,7 +4647,6 @@
 - [getkaiwa/kaiwa](https://github.com/getkaiwa/kaiwa) - [UNMAINTAINED] A modern XMPP Web client
 - [moodle-an-hochschulen/moodle-block_course_overview_campus](https://github.com/moodle-an-hochschulen/moodle-block_course_overview_campus) - Moodle block which provides all functionality of block_course_overview, provides additional filters to be used on university campuses as well as the possibility to hide courses from the course list
 - [githubteacher/dst4l-sept2015](https://github.com/githubteacher/dst4l-sept2015) - Demo repository for DST4L workshop
-- [ydns/bash-updater](https://github.com/ydns/bash-updater) - YDNS Bash Updater Script
 - [GroundApps/ShoppingList](https://github.com/GroundApps/ShoppingList) - 
 - [simpleid/simpleid](https://github.com/simpleid/simpleid) - A simple, personal OpenID provider written in PHP
 - [owncloud-archive/calendar](https://github.com/owncloud-archive/calendar) - The ownCloud calendar app
