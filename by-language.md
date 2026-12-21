@@ -108,6 +108,7 @@
 
 ## C 
 
+- [cohaolain/ndg](https://github.com/cohaolain/ndg) - Open add-ons for Hyundai/Kia Gen5W head units (tested on the Inster). RAM-only, no proprietary files.
 - [uaparit/PebbleOS](https://github.com/uaparit/PebbleOS) - 
 - [AKlitbo/pebble-watchface-lcars](https://github.com/AKlitbo/pebble-watchface-lcars) - An LCARS-inspired watchface for the Pebble Time 2, built on the Pebble App Framework. Five frame themes with mono versions, and four panels you fill with weather, health, sun, moon, and time readouts.
 - [freakified/TimeStylePebble](https://github.com/freakified/TimeStylePebble) - A stylish, customizable face for the Pebble Time.
@@ -1743,7 +1744,7 @@
 - [mtdvio/every-programmer-should-know](https://github.com/mtdvio/every-programmer-should-know) - A collection of (mostly) technical things every software developer should know about
 - [Qwant/qwantmaps](https://github.com/Qwant/qwantmaps) - Central repository for Qwant Maps resources
 - [ft-interactive/story-playbook](https://github.com/ft-interactive/story-playbook) - Guides to a set of news story layout templates, collectively called the Story Playbook
-- [jorgebucaran/awsm.fish](https://github.com/jorgebucaran/awsm.fish) - A curation of prompts, plugins & other Fish treasures 🐚
+- [jorgebucaran/awsm.fish](https://github.com/jorgebucaran/awsm.fish) - A curation of prompts, plugins & other Fish treasures 🫧
 - [NicoleEichenberger/WatermarkOntology](https://github.com/NicoleEichenberger/WatermarkOntology) - A historical watermark ontology based on the WZIS classification schema
 - [horazont/muchopper](https://github.com/horazont/muchopper) - 
 - [WebThingsIO/docs](https://github.com/WebThingsIO/docs) - WebThings Documentation
