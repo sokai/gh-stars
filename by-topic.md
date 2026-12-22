@@ -1013,6 +1013,7 @@
 
 ## continuous-integration 
 
+- [wavelens/gradient](https://github.com/wavelens/gradient) - Self-hosted CI for Nix and NixOS with a built-in binary cache
 - [localstack/localstack](https://github.com/localstack/localstack) - 💻 A fully functional local AWS cloud stack. Develop and test your cloud & Serverless apps offline
 - [phpmetrics/PhpMetrics](https://github.com/phpmetrics/PhpMetrics) - See which PHP code will hurt you next. One command draws your project as a map of complexity, coupling and maintainability, and fails the build when your architecture drifts.
 
@@ -3371,7 +3372,6 @@
 - [can4hou6joeng4/Semaphore](https://github.com/can4hou6joeng4/Semaphore) - Turn any image into ASCII art — free, in-browser, no upload.
 - [dday9/t-pico](https://github.com/dday9/t-pico) - Minimal CSS Framework for semantic HTML forked from PicoCSS
 - [Guanran928/nixpkgs-tracker](https://github.com/Guanran928/nixpkgs-tracker) - Yet another nixpkgs tracker
-- [wavelens/gradient](https://github.com/wavelens/gradient) - nix-based continuous integration system
 - [uaparit/PebbleOS](https://github.com/uaparit/PebbleOS) - 
 - [Nilutpal-2020/jsonos](https://github.com/Nilutpal-2020/jsonos) - A browser-based JSON workbench. View, edit, validate, format, repair, query (JSONPath), transform, diff, and share JSON — all locally in your browser.
 - [LtRock84/werkstattmanager](https://github.com/LtRock84/werkstattmanager) - Nextcloud-App für KFZ-Werkstätten: Fahrzeuge, Terminbuch, Aufträge, Tablet-Zeiterfassung, Auswertungen und Kundennachrichten.
@@ -5738,6 +5738,7 @@
 
 ## self-hosted 
 
+- [wavelens/gradient](https://github.com/wavelens/gradient) - Self-hosted CI for Nix and NixOS with a built-in binary cache
 - [moltis-org/moltis](https://github.com/moltis-org/moltis) - A secure persistent personal agent server in Rust. One binary, sandboxed execution, multi-provider LLMs, voice, memory, Telegram, WhatsApp, Discord, Teams, and MCP tools. Secure by design, runs on you
 - [pulsejet/memories](https://github.com/pulsejet/memories) - Fast, modern and advanced photo management suite. Runs as a Nextcloud app.
 - [ZimengXiong/ExcaliDash](https://github.com/ZimengXiong/ExcaliDash) - Self-hosted Excalidraw workspace and Excalidraw+ alternative with saved drawings, collections, real-time collaboration, and OIDC SSO in Docker Compose.
