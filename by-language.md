@@ -2727,7 +2727,7 @@
 ## Rust 
 
 - [manic-systems/tack](https://github.com/manic-systems/tack) - a full-featured nix pinning system
-- [wavelens/gradient](https://github.com/wavelens/gradient) - nix-based continuous integration system
+- [wavelens/gradient](https://github.com/wavelens/gradient) - Self-hosted CI for Nix and NixOS with a built-in binary cache
 - [moltis-org/moltis](https://github.com/moltis-org/moltis) - A secure persistent personal agent server in Rust. One binary, sandboxed execution, multi-provider LLMs, voice, memory, Telegram, WhatsApp, Discord, Teams, and MCP tools. Secure by design, runs on you
 - [NixOS/nix-index](https://github.com/NixOS/nix-index) - Quickly locate nix packages with specific files [maintainers=@Mic92 @bennofs @figsoda @raitobezarius @r-vdp @samestep]
 - [moooossee/moose](https://github.com/moooossee/moose) - Chat with local and cloud AI
