@@ -3361,6 +3361,7 @@
 
 ## others 
 
+- [LocalPaperAI/ioniqApp](https://github.com/LocalPaperAI/ioniqApp) - Native OOTB Hyundai Gen5W_L (eco3.0) IONIQ Control & Terminal suite — Wireless CarPlay, SSH, Wi-Fi, Auto-Confirm & PTY Terminal
 - [cohaolain/ndg](https://github.com/cohaolain/ndg) - Open add-ons for Hyundai/Kia Gen5W head units (tested on the Inster). RAM-only, no proprietary files.
 - [jcrabapple/mammut](https://github.com/jcrabapple/mammut) - My take on the official Mastodon for Android app
 - [ialana/ErdibanApp](https://github.com/ialana/ErdibanApp) - Debt settlement android application
