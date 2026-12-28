@@ -2743,6 +2743,7 @@
 
 ## linux 
 
+- [MikolajQ/mapstick](https://github.com/MikolajQ/mapstick) - Unofficial navigation firmware downloader for Hyundai, Kia and Genesis vehicles — a GUI for nudl
 - [TheZoraiz/ascii-image-converter](https://github.com/TheZoraiz/ascii-image-converter) - A cross-platform command-line tool to convert images into ascii art and print them on the console. Now supports braille art!
 - [naggie/dsnet](https://github.com/naggie/dsnet) - FAST command to manage a centralised wireguard VPN. Think wg-quick but quicker: key generation + address allocation.
 - [moooossee/moose](https://github.com/moooossee/moose) - Chat with local and cloud AI
@@ -3361,6 +3362,7 @@
 
 ## others 
 
+- [chenxiaolong/nudl](https://github.com/chenxiaolong/nudl) - An unofficial client for downloading HMG (Hyundai, Kia, Genesis) car infotainment firmware
 - [LocalPaperAI/ioniqApp](https://github.com/LocalPaperAI/ioniqApp) - Native OOTB Hyundai Gen5W_L (eco3.0) IONIQ Control & Terminal suite — Wireless CarPlay, SSH, Wi-Fi, Auto-Confirm & PTY Terminal
 - [cohaolain/ndg](https://github.com/cohaolain/ndg) - Open add-ons for Hyundai/Kia Gen5W head units (tested on the Inster). RAM-only, no proprietary files.
 - [jcrabapple/mammut](https://github.com/jcrabapple/mammut) - My take on the official Mastodon for Android app
@@ -3384,7 +3386,7 @@
 - [kevquirk/pureblog](https://github.com/kevquirk/pureblog) - A simple PHP-based blogging platform, designed for personal use.
 - [rotdrop/nextcloud-app-files-archive](https://github.com/rotdrop/nextcloud-app-files-archive) - Archive inspection and extraction as Nextcloud app.
 - [xwtk/hmg_nemesis](https://github.com/xwtk/hmg_nemesis) - Gain control of your Hyundai Motor Group vehicle, NEMESIS provides a way to execute software as root. Compatible with Gen5W head units.
-- [AKlitbo/pebble-watchface-lcars](https://github.com/AKlitbo/pebble-watchface-lcars) - An LCARS-inspired watchface for the Pebble Time 2, built on the Pebble App Framework. Five frame themes with mono versions, and four panels you fill with weather, health, sun, moon, and time readouts.
+- [AKlitbo/pebble-watchface-lcars](https://github.com/AKlitbo/pebble-watchface-lcars) - An LCARS-inspired watchface for the Pebble Time 2 and Round 2, built on the Pebble App Framework. Starfleet, Klingon, and Romulan layouts, 15 colour schemes, and panels you fill with weather, health, 
 - [n0pashkov/netbird-tui](https://github.com/n0pashkov/netbird-tui) - A terminal UI for the local NetBird daemon. It uses the daemon gRPC socket directly and keeps common monitoring and management tasks in one keyboard-driven interface.
 - [NixOS/nixpkgs-committers](https://github.com/NixOS/nixpkgs-committers) - Tracking of changes to Nixpkgs committers
 - [xz-dev/numlockw](https://github.com/xz-dev/numlockw) - Control the state of NumLock
@@ -5565,6 +5567,7 @@
 
 ## rust 
 
+- [MikolajQ/mapstick](https://github.com/MikolajQ/mapstick) - Unofficial navigation firmware downloader for Hyundai, Kia and Genesis vehicles — a GUI for nudl
 - [moltis-org/moltis](https://github.com/moltis-org/moltis) - A secure persistent personal agent server in Rust. One binary, sandboxed execution, multi-provider LLMs, voice, memory, Telegram, WhatsApp, Discord, Teams, and MCP tools. Secure by design, runs on you
 - [moooossee/moose](https://github.com/moooossee/moose) - Chat with local and cloud AI
 - [svandragt/vivace](https://github.com/svandragt/vivace) - Rust reimplementation of Composer that installs from composer.lock faster than PHP Composer
@@ -6418,6 +6421,7 @@
 
 ## windows 
 
+- [MikolajQ/mapstick](https://github.com/MikolajQ/mapstick) - Unofficial navigation firmware downloader for Hyundai, Kia and Genesis vehicles — a GUI for nudl
 - [Sovereign-Engineering/obscuravpn-client](https://github.com/Sovereign-Engineering/obscuravpn-client) - Obscura VPN Rust library and App (available on all major platforms)
 - [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity) - A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.
 - [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - See which apps are talking to the internet, where your traffic goes, and when connections break, all from your terminal.
