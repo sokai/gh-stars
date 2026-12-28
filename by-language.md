@@ -109,7 +109,7 @@
 ## C 
 
 - [cohaolain/ndg](https://github.com/cohaolain/ndg) - Open add-ons for Hyundai/Kia Gen5W head units (tested on the Inster). RAM-only, no proprietary files.
-- [AKlitbo/pebble-watchface-lcars](https://github.com/AKlitbo/pebble-watchface-lcars) - An LCARS-inspired watchface for the Pebble Time 2, built on the Pebble App Framework. Five frame themes with mono versions, and four panels you fill with weather, health, sun, moon, and time readouts.
+- [AKlitbo/pebble-watchface-lcars](https://github.com/AKlitbo/pebble-watchface-lcars) - An LCARS-inspired watchface for the Pebble Time 2 and Round 2, built on the Pebble App Framework. Starfleet, Klingon, and Romulan layouts, 15 colour schemes, and panels you fill with weather, health, 
 - [freakified/TimeStylePebble](https://github.com/freakified/TimeStylePebble) - A stylish, customizable face for the Pebble Time.
 - [rvaiya/keyd](https://github.com/rvaiya/keyd) - A key remapping daemon for linux.
 - [sudo-project/sudo](https://github.com/sudo-project/sudo) - Utility to execute a command as another user
@@ -2721,6 +2721,8 @@
 
 ## Rust 
 
+- [MikolajQ/mapstick](https://github.com/MikolajQ/mapstick) - Unofficial navigation firmware downloader for Hyundai, Kia and Genesis vehicles — a GUI for nudl
+- [chenxiaolong/nudl](https://github.com/chenxiaolong/nudl) - An unofficial client for downloading HMG (Hyundai, Kia, Genesis) car infotainment firmware
 - [manic-systems/tack](https://github.com/manic-systems/tack) - a full-featured nix pinning system
 - [wavelens/gradient](https://github.com/wavelens/gradient) - Self-hosted CI for Nix and NixOS with a built-in binary cache
 - [moltis-org/moltis](https://github.com/moltis-org/moltis) - A secure persistent personal agent server in Rust. One binary, sandboxed execution, multi-provider LLMs, voice, memory, Telegram, WhatsApp, Discord, Teams, and MCP tools. Secure by design, runs on you
